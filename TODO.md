@@ -24,32 +24,36 @@ Already Present in Julia
 ------------------------
 
 * `asinh`
-* `cirrange`.  It is equivalent to `mod(x, 360)`, or to `mod2pi(x)` for the `[0,
-  2pi)` range.
+* `avg`. It is present as `Statistics.mean` in the Julia standard library.
+* `cirrange`.  It is equivalent to `mod(x, 360)`,
+  or to `mod2pi(x)` for the `[0, 2pi)` range.
+* `tabinv`. It is equivalent to `findfirst` and `findall` in Julia.
 * `minmax`.  It is called `extrema` in Julia.
+* `n_bytes`. It is called `sizeof()` in Julia.
 * `permute`.  It is called `randperm` in Julia.
+* `remchar`. It is equivalent to `replace(str, c => "")` in Julia.
 * `to_hex`.  It is called `hex` in Julia.
 
 Present in Other Libraries
 --------------------------
 
-* `aper`, see https://github.com/kbarbary/AperturePhotometry.jl
+* `aper`, see <https://github.com/kbarbary/AperturePhotometry.jl>
 * `cosmo_param`, see `Cosmology` package
-  (https://github.com/JuliaAstro/Cosmology.jl)
+  (<https://github.com/JuliaAstro/Cosmology.jl>)
 * `galage`, see `Cosmology` package
-  (https://github.com/JuliaAstro/Cosmology.jl)
+  (<https://github.com/JuliaAstro/Cosmology.jl>)
 * `glactc_pm`, see `SkyCoords` package
-  (https://github.com/kbarbary/SkyCoords.jl)
-* `glactc`, see `SkyCoords` package (https://github.com/kbarbary/SkyCoords.jl)
+  (<https://github.com/kbarbary/SkyCoords.jl>)
+* `glactc`, see `SkyCoords` package (<https://github.com/kbarbary/SkyCoords.jl>)
 * `jplephinterp`, see `JPLEphemeris.jl` package
-  (https://github.com/helgee/JPLEphemeris.jl)
+  (<https://github.com/helgee/JPLEphemeris.jl>)
 * `jplephread`, see `JPLEphemeris.jl` package
-  (https://github.com/helgee/JPLEphemeris.jl)
+  (<https://github.com/helgee/JPLEphemeris.jl>)
 * `jplephtest`, see `JPLEphemeris.jl` package
-  (https://github.com/helgee/JPLEphemeris.jl)
+  (<https://github.com/helgee/JPLEphemeris.jl>)
 * `lumdist`, see `Cosmology` package
-  (https://github.com/JuliaAstro/Cosmology.jl)
-* `readcol`, use `readdlm`
+  (<https://github.com/JuliaAstro/Cosmology.jl>)
+* `readcol`, use `DelimitedFiles.readdlm`
 
 Missing in AstroLib.jl
 ----------------------
@@ -275,6 +279,8 @@ Missing in AstroLib.jl
 
 ### FITS I/O
 
+Use FITSIO.jl or FITSFiles.jl
+
 * `check_fits`
 * `fits_add_checksum`
 * `fits_ascii_encode`
@@ -328,13 +334,12 @@ Missing in AstroLib.jl
 
 ### Math and Statistics
 
-* `avg`
 * `cic`
 * `cspline`
 * `factor`
 * `fitexy`
 * `flegendre`
-* `gaussian`
+* `gaussian` - Use `Distributions.Normal`
 * `hermite`
 * `ksone`
 * `kstwo`
@@ -353,23 +358,22 @@ Missing in AstroLib.jl
 * `ngp`
 * `pca`
 * `pent`
-* `poidev`
+* `poidev` - Use `Distributions.Poisson`
 * `polint`
 * `poly_smooth`
 * `polyleg`
 * `prob_ks`
 * `prob_kuiper`
-* `qsimp`
-* `qtrap`
+* `qsimp` - Use NumericalIntegration.jl or Integrals.jl
+* `qtrap` - Use Trapz.jl
 * `quadterp`
-* `randomchi`
-* `randomdir`
-* `randomgam`
+* `randomchi` - Use Distributions.jl
+* `randomdir` - Use Distributions.jl
+* `randomgam` - Use Distributions.jl
 * `randomp`
 * `randomwish`
 * `safe_correlate`
 * `sixlin`
-* `tabinv`
 * `transform_coeff`
 * `trapzd`
 * `tsc`
@@ -377,6 +381,8 @@ Missing in AstroLib.jl
 * `zbrent`
 
 ### Plotting Procedures
+
+Use any of Plots.jl, Makie.jl, or UnicodePlots.jl
 
 * `al_legend`
 * `al_legendtest`
@@ -405,7 +411,7 @@ Missing in AstroLib.jl
 
 ### Robust Statistics
 
-* `autohist`
+* `autohist` - Use Distributions.jl for fitting and Makie.jl or Plots.jl for plotting
 * `biweight_mean`
 * `histogauss`
 * `medsmooth`
@@ -475,9 +481,7 @@ Missing in AstroLib.jl
 * `make_2d`
 * `match`
 * `match2`
-* `minmax`
 * `mrd_skip`
-* `n_bytes`
 * `nint`
 * `nulltrim`
 * `one_arrow`
@@ -488,7 +492,6 @@ Missing in AstroLib.jl
 * `readcol`
 * `readfmt`
 * `rem_dup`
-* `remchar`
 * `remove`
 * `repchr`
 * `repstr`
