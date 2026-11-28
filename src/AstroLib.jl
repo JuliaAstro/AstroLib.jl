@@ -3,6 +3,7 @@
 
 __precompile__()
 
+#! format: off
 module AstroLib
 using Dates, LinearAlgebra, Printf
 using StaticArrays
@@ -32,3 +33,4 @@ include("types.jl")
 include("common.jl")
 
 end # module
+#! format: on

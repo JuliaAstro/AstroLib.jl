@@ -98,7 +98,7 @@ function _frebin(image::AbstractArray{T}, nsout::S, nlout::S, total::Bool) where
 end
 
 """
-    frebin(image, nsout, nlout=1, total=false) -> rebinned_image
+    frebin(image, nsout, nlout = 1, total = false) -> rebinned_image
 
 ### Purpose ###
 
@@ -127,7 +127,7 @@ the sum of the x and y coordinates in the original image:
 ```jldoctest
 julia> using AstroLib
 
-julia> image = [x+y for x in 1:800, y in 1:800];
+julia> image = [x + y for x in 1:800, y in 1:800];
 
 julia> size(image)
 (800, 800)
@@ -135,7 +135,7 @@ julia> size(image)
 julia> sum(image)
 512640000
 
-julia> image1 = frebin(image, 850, 900, total=true);
+julia> image1 = frebin(image, 850, 900, total = true);
 
 julia> size(image1)
 (850, 900)
@@ -152,28 +152,28 @@ than the *total* pixel value in the image:
 ```jldoctest
 julia> using AstroLib
 
-julia> image = [x+y for x in 1:800, y in 1:800];
+julia> image = [x + y for x in 1:800, y in 1:800];
 
 julia> size(image)
 (800, 800)
 
-julia> sum(image)/length(image)
+julia> sum(image) / length(image)
 801.0
 
-julia> image1 = frebin(image, 400, 400, total=false);
+julia> image1 = frebin(image, 400, 400, total = false);
 
 julia> size(image1)
 (400, 400)
 
-julia> (sum(image1)/length(image1)) ≈ (sum(image)/length(image))
+julia> (sum(image1) / length(image1)) ≈ (sum(image) / length(image))
 true
 
-julia> image2 = frebin(image, 1600, 1600, total=false);
+julia> image2 = frebin(image, 1600, 1600, total = false);
 
 julia> size(image2)
 (1600, 1600)
 
-julia> (sum(image2)/length(image2)) ≈ (sum(image)/length(image))
+julia> (sum(image2) / length(image2)) ≈ (sum(image) / length(image))
 true
 ```
 
@@ -190,7 +190,7 @@ julia> size(image)
 julia> sum(image)
 320400
 
-julia> sum(image)/length(image)
+julia> sum(image) / length(image)
 400.5
 
 julia> image1 = frebin(image, 1600);
@@ -198,10 +198,10 @@ julia> image1 = frebin(image, 1600);
 julia> size(image1)
 (1600,)
 
-julia> (sum(image1)/length(image1)) ≈ (sum(image)/length(image))
+julia> (sum(image1) / length(image1)) ≈ (sum(image) / length(image))
 true
 
-julia> image2 = frebin(image, 410, total=true);
+julia> image2 = frebin(image, 410, total = true);
 
 julia> size(image2)
 (410,)

@@ -45,7 +45,7 @@ The 2-tuple ``(x, y)``:
 ```jldoctest
 julia> using AstroLib
 
-julia> eqpole(100, 35, southpole=true)
+julia> eqpole(100, 35, southpole = true)
 (-111.18287262822456, -19.604540237028665)
 
 julia> eqpole(80, 19)

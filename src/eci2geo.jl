@@ -61,7 +61,7 @@ System planets in meters are stored into `AstroLib.planets` dictionary.
 ```jldoctest
 julia> using AstroLib
 
-julia> x = AstroLib.planets["earth"].eqradius*1e-3 + 600;
+julia> x = AstroLib.planets["earth"].eqradius * 1.0e-3 + 600;
 
 julia> lat, long, alt = eci2geo(x, 0, 0, jdcnv("2015-06-30T14:03:12.857"))
 (0.0, 230.87301833205856, 600.0)

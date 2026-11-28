@@ -98,7 +98,7 @@ A 2-tuple `(ticsize, incr)`:
 ```jldoctest
 julia> using AstroLib
 
-julia> tics(55, 60, 100.0, 1/2)
+julia> tics(55, 60, 100.0, 1 / 2)
 (0.66, 2.0)
 
 julia> tics(30, 60, 12, 2, true)

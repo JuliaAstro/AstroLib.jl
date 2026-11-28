@@ -2,7 +2,7 @@
 # Copyright (C) 2016 Mosè Giordano.
 
 """
-    get_date([date, old=true, timetag=true]) -> string
+    get_date([date, old = true, timetag = true]) -> string
 
 ### Purpose ###
 
@@ -48,7 +48,7 @@ string will have `"DD/MM/YYThh:mm:ss"` format.
 ```jldoctest
 julia> using AstroLib, Dates
 
-julia> get_date(DateTime(21937, 05, 30, 09, 59, 00), timetag=true)
+julia> get_date(DateTime(21937, 05, 30, 09, 59, 00), timetag = true)
 "21937-05-30T09:59:00"
 ```
 

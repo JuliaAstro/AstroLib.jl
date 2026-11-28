@@ -39,7 +39,7 @@ Use [Plots.jl](https://github.com/JuliaPlots/Plots.jl/) for plotting.
 
 ```julia
 using Plots
-frequency = exp10.(range(12, stop=15.4, length=1000));
+frequency = exp10.(range(12, stop = 15.4, length = 1000));
 temperature = ones(size(frequency)) * 8000;
 flux = planck_freq.(frequency, temperature);
 plot(frequency, flux)

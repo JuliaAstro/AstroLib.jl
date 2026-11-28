@@ -144,8 +144,10 @@ and the pressure is 781 millibars. The Julian date for this time is 2466879.7083
 ```jldoctest
 julia> using AstroLib
 
-julia> ra_o, dec_o = hor2eq(ten(37,54,41), ten(264,55,06), 2466879.7083333,
-                            "kpno", pressure = 781, temperature = 273)
+julia> ra_o, dec_o = hor2eq(
+           ten(37, 54, 41), ten(264, 55, 06), 2466879.7083333,
+           "kpno", pressure = 781, temperature = 273
+       )
 (3.3224480269254713, 15.19061543702944, 54.61174536229464)
 
 julia> adstring(ra_o, dec_o)

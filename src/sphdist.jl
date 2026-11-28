@@ -48,7 +48,7 @@ is expressed in radians unless `degrees` keyword is set to `true`.
 ```jldoctest
 julia> using AstroLib
 
-julia> sphdist(120, -43, 175, +22, degrees=true)
+julia> sphdist(120, -43, 175, +22, degrees = true)
 82.33037963318735
 ```
 

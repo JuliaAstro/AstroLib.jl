@@ -1,5 +1,6 @@
 # This file is a part of AstroLib.jl. License is MIT "Expat".
 
+#! format: off
 const dcfel = @SMatrix [
     1.7400353  6.2833195099091e2  5.2796e-6 ;
     6.2565836  6.2830194572674e2 -2.6180e-6 ;
@@ -87,6 +88,8 @@ const ccampm = @SMatrix [
 ]
 
 const ccpamv = @SVector [8.326827e-11, 1.843484e-11, 1.988712e-12, 1.881276e-12]
+
+#! format: on
 
 function _baryvel(dje::T) where {T <: AbstractFloat}
     # Time arguments.

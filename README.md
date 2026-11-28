@@ -33,7 +33,7 @@ installed with [Julia built-in package
 manager](https://julialang.github.io/Pkg.jl/stable/).  In a Julia session, after
 entering the package manager mode with `]`, run the command
 
-```julia
+```julia-repl
 pkg> add AstroLib
 ```
 
@@ -44,7 +44,7 @@ automatically downloaded when building the package.  Should these files be
 missing for some reason, you will be able to load the package but some functions
 may not work properly.  You can manually build the package with
 
-```julia
+```julia-repl
 julia> Pkg.build("AstroLib")
 ```
 
@@ -64,7 +64,7 @@ performing calculations according to
 [propagation of uncertainty rules](https://en.wikipedia.org/wiki/Propagation_of_uncertainty).
 For example:
 
-``` julia
+```julia
 using AstroLib, Measurements
 mag2flux(12.54 ± 0.03)
 # => 3.499451670283562e-14 ± 9.669342299577655e-16
@@ -89,7 +89,7 @@ whose fields are
 The type constructor `Observatory` can be used to create a new `Observatory`
 object.  Its syntax is
 
-``` julia
+```julia
 Observatory(name, lat, long, alt, tz)
 ```
 
@@ -102,7 +102,7 @@ A predefined list of some observing sites is provided with
 abbreviated names of the observatories.  For example, you can access information
 of the European Southern Observatory with
 
-``` julia
+```julia-repl
 julia> obs = AstroLib.observatories["eso"]
 Observatory: European Southern Observatory
 latitude:    -29.256666666666668°N
@@ -116,7 +116,7 @@ julia> obs.longitude
 
 You can list all keys of the dictionary with
 
-``` julia
+```julia
 keys(AstroLib.observatories)
 ```
 
@@ -129,20 +129,20 @@ planets.  Its fields are
 
 * Designation:
 
-	* `name`: the name
+  * `name`: the name
 
 * Physical characteristics:
 
-	* `radius`: mean radius in meters
-	* `eqradius`: equatorial radius in meters
-	* `polradius`: polar radius in meters
-	* `mass`: mass in kilogram
+  * `radius`: mean radius in meters
+  * `eqradius`: equatorial radius in meters
+  * `polradius`: polar radius in meters
+  * `mass`: mass in kilogram
 
 * Orbital characteristics (epoch J2000):
 
-	* `ecc`: eccentricity of the orbit
-	* `axis`: semi-major axis of the orbit in meters
-	* `period`: sidereal orbital period in seconds
+  * `ecc`: eccentricity of the orbit
+  * `axis`: semi-major axis of the orbit in meters
+  * `period`: sidereal orbital period in seconds
 
 The constructor has this syntax:
 
@@ -154,7 +154,7 @@ The list of Solar System planets, from Mercury to Pluto, is available with
 `AstroLib.planets` dictionary.  The keys of this dictionary are the lowercase
 names of the planets.  For example:
 
-``` julia
+```julia-repl
 julia> AstroLib.planets["mercury"]
 Planet:            Mercury
 mean radius:       2.4397e6 m
@@ -179,13 +179,13 @@ Every function provided has detailed documentation that can be
 [accessed](http://docs.julialang.org/en/stable/manual/documentation/#accessing-documentation)
 at Julia REPL with
 
-``` julia
+```julia-repl
 julia> ?FunctionName
 ```
 
 or with
 
-``` julia
+```julia-repl
 julia> @doc FunctionName
 ```
 

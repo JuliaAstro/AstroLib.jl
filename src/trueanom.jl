@@ -51,7 +51,7 @@ Use [Plots.jl](https://github.com/JuliaPlots/Plots.jl/) for plotting.
 
 ```julia
 using Plots
-M = range(0, stop=2pi, length=1001)[1:end-1];
+M = range(0, stop = 2pi, length = 1001)[1:(end - 1)];
 p = plot()
 for ecc in (0, 0.5, 0.9)
     plot!(p, M, mod2pi.(trueanom.(kepler_solver.(M, ecc), ecc)))

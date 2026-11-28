@@ -55,7 +55,7 @@ Find the RA, Dec of Venus on 1992 Dec 20
 ```jldoctest
 julia> using AstroLib, Dates
 
-julia> adstring(planet_coords(DateTime(1992,12,20),2))
+julia> adstring(planet_coords(DateTime(1992, 12, 20), 2))
 " 21 05 02.8  -18 51 41"
 ```
 

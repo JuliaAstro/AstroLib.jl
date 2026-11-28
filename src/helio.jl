@@ -2,6 +2,7 @@
 
 # dpdt gives the time rate of change of the mean orbital quantities
 # dpdt elements taken from https://ssd.jpl.nasa.gov/txt/p_elem_t1.txt
+#! format: off
 const dpd = @SMatrix [
      0.00000037  0.00001906 -0.00594749 -0.12534081  0.16047689 149472.67411175;
      0.00000390 -0.00004107 -0.00078890 -0.27769418  0.00268329  58517.81538729;
@@ -13,6 +14,7 @@ const dpd = @SMatrix [
      0.00026291  0.00005105  0.00035372 -0.00508664 -0.32241464    218.45945325;
     -0.00031596  0.00005170  0.00004818 -0.01183482 -0.04062942    145.20780515
 ]
+#! format: on
 
 const record = Dict(
     1 => "mercury", 2 => "venus", 3 => "earth", 4 => "mars", 5 => "jupiter",
@@ -83,7 +85,7 @@ for Saturn.
   ```jldoctest
   julia> using AstroLib
 
-  julia> helio(jdcnv(2000,08,23,0), 2)
+  julia> helio(jdcnv(2000, 08, 23, 0), 2)
   (0.7213758288364316, 198.39093251916148, 2.887355631705488)
   ```
 

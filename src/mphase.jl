@@ -48,7 +48,7 @@ plotting
 ```julia
 using Dates
 using Plots
-points = DateTime(2018,01,01):Dates.Hour(1):DateTime(2018,01,31,23,59,59);
+points = DateTime(2018, 01, 01):Dates.Hour(1):DateTime(2018, 01, 31, 23, 59, 59);
 plot(points, mphase.(jdcnv.(points)))
 ```
 

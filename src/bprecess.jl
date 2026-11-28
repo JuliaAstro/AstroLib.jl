@@ -1,6 +1,7 @@
 # This file is a part of AstroLib.jl. License is MIT "Expat".
 # Copyright (C) 2016 Mosè Giordano.
 
+#! format: off
 const Mbprec = @SMatrix[
      0.9999256795  0.0111814828  0.0048590039 -2.4238984e-6 -2.710544e-8   -1.177742e-8
     -0.0111814828  0.9999374849 -2.71771e-5    2.710544e-8  -2.42392702e-6  6.585e-11
@@ -9,6 +10,7 @@ const Mbprec = @SMatrix[
     -0.23856      -0.002667      0.012254     -0.01118145    0.99991613    -2.717e-5
      0.43573      -0.008541      0.002117     -0.00485852   -2.716e-5       0.99996684
 ]
+#! format: on
 
 # Note: IDL version of `bprecess' changes in-place "muradec", "parallax" and
 # "radvel".  We don't do anything like this, but calculations are below,
@@ -207,13 +209,13 @@ HD 119288.  Find the B1950 position.
 ```jldoctest
 julia> using AstroLib
 
-julia> muradec = 100*[-15*0.0257, -0.090]; # convert to century proper motion
+julia> muradec = 100 * [-15 * 0.0257, -0.09]; # convert to century proper motion
 
-julia> ra = ten(13, 42, 12.74)*15;
+julia> ra = ten(13, 42, 12.74) * 15;
 
 julia> decl = ten(8, 23, 17.69);
 
-julia> adstring(bprecess(ra, decl, muradec), precision=2)
+julia> adstring(bprecess(ra, decl, muradec), precision = 2)
 " 13 39 44.526  +08 38 28.63"
 ```
 
