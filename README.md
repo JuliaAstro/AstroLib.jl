@@ -220,7 +220,7 @@ author is Mosè Giordano.
 
 
 [docs-dev-img]: https://img.shields.io/badge/docs-dev-blue.svg
-[docs-dev-url]: http://juliaastro.github.io/AstroLib.jl/dev/
+[docs-dev-url]: https://juliaastro.github.io/AstroLib.jl/dev/
 
 [docs-stable-img]: https://img.shields.io/badge/docs-stable-blue.svg
 [docs-stable-url]: https://juliaastro.github.io/AstroLib/stable/
