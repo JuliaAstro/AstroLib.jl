@@ -54,7 +54,7 @@ julia> mag2flux(8.3)
 julia> mag2flux(8.3, 12)
 7.58577575029182e-9
 
-julia> mag2flux(8.3, ABwave=12)
+julia> mag2flux(8.3, ABwave = 12)
 3.624411568301719e-7
 ```
 

@@ -51,7 +51,7 @@ y coordinates:
 ```jldoctest
 julia> using AstroLib
 
-julia> image = [x+y for x in 1:10, y in 1:10];
+julia> image = [x + y for x in 1:10, y in 1:10];
 
 julia> fshift(image, 0.5, 0.5)
 10×10 Matrix{Float64}:

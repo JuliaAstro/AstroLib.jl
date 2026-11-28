@@ -51,7 +51,7 @@ Get ``(x ,y)`` Aitoff coordinates of Sirius, whose Galactic coordinates are
 ```jldoctest
 julia> using AstroLib
 
-julia> x, y = aitoff(227.23, -8.890)
+julia> x, y = aitoff(227.23, -8.89)
 (-137.92196683723276, -11.772527357473054)
 ```
 

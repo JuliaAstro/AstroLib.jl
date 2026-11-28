@@ -98,7 +98,7 @@ function show(io::IO, pl::Planet)
     println(io, "inclination:                 ", pl.inc, " °")
     println(io, "longitude of ascending node: ", pl.asc_long, " °")
     println(io, "longitude of perihelion:     ", pl.per_long, " °")
-    print(io,   "mean longitude:              ", pl.mean_long, " °")
+    print(io, "mean longitude:              ", pl.mean_long, " °")
     return
 end
 

@@ -70,10 +70,10 @@ and `truncate` keywords, see above.
 ```jldoctest
 julia> using AstroLib
 
-julia> adstring(30.4, -1.23, truncate=true)
+julia> adstring(30.4, -1.23, truncate = true)
 " 02 01 35.9  -01 13 48"
 
-julia> adstring.([30.4, -15.63], [-1.23, 48.41], precision=1)
+julia> adstring.([30.4, -15.63], [-1.23, 48.41], precision = 1)
 2-element Vector{String}:
  " 02 01 36.00  -01 13 48.0"
  " 22 57 28.80  +48 24 36.0"

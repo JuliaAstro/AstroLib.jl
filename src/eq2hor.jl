@@ -129,8 +129,10 @@ Optional keyword arguments:
 ```jldoctest
 julia> using AstroLib
 
-julia> alt_o, az_o = eq2hor(ten(6,40,58.2)*15, ten(9,53,44), 2460107.25, ten(50,31,36),
-                            ten(6,51,18), 369, pressure = 980, temperature=283)
+julia> alt_o, az_o = eq2hor(
+           ten(6, 40, 58.2) * 15, ten(9, 53, 44), 2460107.25, ten(50, 31, 36),
+           ten(6, 51, 18), 369, pressure = 980, temperature = 283
+       )
 (16.423991509721567, 265.60656932130564, 76.11502253130612)
 
 julia> adstring(az_o, alt_o)

@@ -235,7 +235,7 @@ difference in the position calculation.
 
   julia> jd = jdcnv(1992, 4, 12);
 
-  julia> adstring(moonpos(jd)[1:2],precision=1)
+  julia> adstring(moonpos(jd)[1:2], precision = 1)
   " 08 58 45.23  +13 46 06.1"
   ```
 

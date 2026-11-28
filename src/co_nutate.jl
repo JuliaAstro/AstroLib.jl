@@ -66,10 +66,10 @@ position due to the Earth's nutation.
 ```jldoctest
 julia> using AstroLib
 
-julia> jd = jdcnv(2028,11,13,4,56)
+julia> jd = jdcnv(2028, 11, 13, 4, 56)
 2.4620887055555554e6
 
-julia> co_nutate(jd,ten(2,46,11.331) * 15,ten(49,20,54.54))
+julia> co_nutate(jd, ten(2, 46, 11.331) * 15, ten(49, 20, 54.54))
 (0.004400660977140092, 0.00172668646508356, 0.40904016038217555, 14.859389427896472, 2.703809037235057)
 ```
 

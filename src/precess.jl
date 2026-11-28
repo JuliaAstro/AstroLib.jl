@@ -62,10 +62,10 @@ its coordinates at J1985.0
 ```jldoctest
 julia> using AstroLib
 
-julia> ra, dec = ten(2,31,46.3)*15, ten(89,15,50.6)
+julia> ra, dec = ten(2, 31, 46.3) * 15, ten(89, 15, 50.6)
 (37.94291666666666, 89.26405555555556)
 
-julia> adstring(precess(ra, dec, 2000, 1985), precision=1)
+julia> adstring(precess(ra, dec, 2000, 1985), precision = 1)
 " 02 16 22.73  +89 11 47.3"
 ```
 
@@ -78,7 +78,7 @@ julia> using AstroLib
 julia> ra, dec = ten(21, 59, 33.053) * 15, ten(-56, 59, 33.053)
 (329.88772083333333, -56.992514722222225)
 
-julia> adstring(precess(ra, dec, 1950, 1975, FK4=true), precision=1)
+julia> adstring(precess(ra, dec, 1950, 1975, FK4 = true), precision = 1)
 " 22 01 15.46  -56 52 18.7"
 ```
 

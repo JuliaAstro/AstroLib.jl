@@ -70,7 +70,7 @@ degrees.  What are the local hour angle and declination of this object?
 ```jldoctest
 julia> using AstroLib
 
-julia> ha, dec = altaz2hadec(ten(59,05,10), ten(133,18,29), 43.07833)
+julia> ha, dec = altaz2hadec(ten(59, 05, 10), ten(133, 18, 29), 43.07833)
 (336.6828582472844, 19.182450965120402)
 ```
 The widely available XEPHEM code gets:

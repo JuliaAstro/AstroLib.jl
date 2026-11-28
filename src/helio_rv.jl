@@ -61,9 +61,9 @@ date(s) specified by `jd`.
 
   ```julia
   using Plots
-  φ = range(0, stop=2, length=1000); # Generate 1000 phase points
+  φ = range(0, stop = 2, length = 1000) # Generate 1000 phase points
   plot(φ, helio_rv.(φ, 0, 1, 0, 100, 0.6, 45)) # Plot 1st component
-  plot(φ, helio_rv.(φ, 0, 1, 0, 100, 0.6, 45+180)) # Plot 2nd component
+  plot(φ, helio_rv.(φ, 0, 1, 0, 100, 0.6, 45 + 180)) # Plot 2nd component
   ```
 
 ### Notes ###

@@ -56,10 +56,10 @@ due to aberration on 2028 Nov 13.19 TD
 ```jldoctest
 julia> using AstroLib
 
-julia> jd = jdcnv(2028,11,13,4, 56)
+julia> jd = jdcnv(2028, 11, 13, 4, 56)
 2.4620887055555554e6
 
-julia> co_aberration(jd,ten(2,46,11.331)*15,ten(49,20,54.54))
+julia> co_aberration(jd, ten(2, 46, 11.331) * 15, ten(49, 20, 54.54))
 (30.04404628365077, 6.699400463119431)
 ```
 

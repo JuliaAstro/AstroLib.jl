@@ -55,7 +55,7 @@ julia> flux2mag(5.2e-15)
 julia> flux2mag(5.2e-15, 15)
 20.709991640913003
 
-julia> flux2mag(5.2e-15, ABwave=15)
+julia> flux2mag(5.2e-15, ABwave = 15)
 27.423535345634598
 ```
 

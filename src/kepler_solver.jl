@@ -92,7 +92,7 @@ motion ``0 ≤ e ≤ 1``.
 
   julia> ecc = 0.7;
 
-  julia> E = kepler_solver(8pi/3, ecc)
+  julia> E = kepler_solver(8pi / 3, ecc)
   2.5085279492864223
   ```
 
@@ -104,7 +104,7 @@ motion ``0 ≤ e ≤ 1``.
   ```julia
   using AstroLib
   using Plots
-  M = range(0, stop=2pi, length=1001)[1:end-1];
+  M = range(0, stop = 2pi, length = 1001)[1:(end - 1)];
   for ecc in (0, 0.5, 0.9)
       plot(M, mod2pi.(kepler_solver.(M, ecc)))
   end

@@ -115,7 +115,7 @@ by CD Pike, which was adapted from a FORTRAN routine by B. Emerson (RGO).
   ```jldoctest
   julia> using AstroLib
 
-  julia> adstring(sunpos(jdcnv(1982, 5, 1))[1:2], precision=2)
+  julia> adstring(sunpos(jdcnv(1982, 5, 1))[1:2], precision = 2)
   " 02 31 32.614  +14 54 34.92"
   ```
 
@@ -132,7 +132,7 @@ by CD Pike, which was adapted from a FORTRAN routine by B. Emerson (RGO).
 
   days = DateTime(2016):Day(1):DateTime(2016, 12, 31);
   ra, declin = sunpos(jdcnv.(days));
-  plot(days, ra/15); plot(days, declin)
+  plot(days, ra / 15); plot(days, declin)
   ```
 
 ### Notes ###
